@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLeaf | Plants for Every Space</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <nav class="nav container">
+      <a class="brand" href="#home">green<span>leaf</span></a>
+      <div class="nav-links"><a href="#plants">Plants</a><a href="#care">Plant care</a><a href="#order">Order</a></div>
+    </nav>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">BRING NATURE HOME</p>
+        <h1>A little green<br>goes a <em>long way.</em></h1>
+        <p>Find the perfect plant for your home, desk or balcony. Start your own green corner with GreenLeaf.</p>
+        <a class="shop-button" href="#plants">Find your plant</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1100&q=85" alt="Green indoor plants in a bright room">
+    </section>
+  </header>
+
+  <main>
+    <section class="plant-section container" id="plants">
+      <div class="section-title"><div><p class="eyebrow">A GREEN HOME IS A HAPPY HOME</p><h2>Choose your plant</h2></div><p>Easy-care favourites for every corner.</p></div>
+      <div class="plant-grid">
+        <article class="plant-card">
+          <img src="https://images.unsplash.com/photo-1700213040197-d13ed110bfb9?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Monstera plant in a pot">
+          <div class="plant-info"><span class="plant-type">INDOOR FAVOURITE</span><h3>Monstera</h3><p>Bright, beautiful leaves for your living space.</p><strong>₹599</strong></div>
+        </article>
+        <article class="plant-card">
+          <img src="https://images.unsplash.com/photo-1687552212914-03a30c82053c?q=80&w=1615&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Snake plant in a pot">
+          <div class="plant-info"><span class="plant-type">EASY CARE</span><h3>Snake Plant</h3><p>A hardy plant that suits busy lifestyles.</p><strong>₹399</strong></div>
+        </article>
+        <article class="plant-card">
+          <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=800&q=85" alt="Small succulent plant">
+          <div class="plant-info"><span class="plant-type">DESK FRIENDLY</span><h3>Succulent</h3><p>A compact touch of green for your desk.</p><strong>₹249</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="care-section" id="care">
+      <div class="container care-inner">
+        <div><p class="eyebrow">KEEP YOUR PLANTS HAPPY</p><h2>Three simple plant-care tips</h2></div>
+        <div class="care-tips">
+          <article><span>01</span><div><h3>Find the right light</h3><p>Check whether your plant prefers bright or indirect sunlight.</p></div></article>
+          <article><span>02</span><div><h3>Water with care</h3><p>Touch the soil before watering and avoid keeping it too wet.</p></div></article>
+          <article><span>03</span><div><h3>Give it room to grow</h3><p>Choose a pot with drainage and enough space for its roots.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-section container" id="order">
+      <div>
+        <p class="eyebrow">LET'S MAKE YOUR SPACE GREENER</p>
+        <h2>Place an order</h2>
+        <p class="order-copy">Choose a plant and share your delivery details. We will get in touch to confirm your order.</p>
+        <div class="delivery-note"><strong>GreenLeaf promise</strong><p>Carefully packed plants, friendly guidance and greener spaces.</p></div>
+      </div>
+      <form action="#" method="get">
+        <label for="customer">Your name</label>
+        <input id="customer" name="customer" type="text" placeholder="Full name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="plant">Select a plant</label>
+        <select id="plant" name="plant"><option>Monstera — ₹599</option><option>Snake Plant — ₹399</option><option>Succulent — ₹249</option></select>
+        <label for="quantity">Quantity</label>
+        <input id="quantity" name="quantity" type="number" min="1" max="10" value="1">
+        <label for="address">Delivery address</label>
+        <textarea id="address" name="address" rows="3" placeholder="House number, street and city"></textarea>
+        <button class="shop-button" type="submit">Send order request</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>greenleaf</p><span>Grow a little happiness every day. © 2026</span></footer>
+</body>
+</html>
