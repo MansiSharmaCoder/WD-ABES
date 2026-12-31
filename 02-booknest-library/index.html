@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest | Community Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <a class="brand" href="#">Book<span>Nest.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#books">Books</a>
+        <a href="#membership">Membership</a>
+      </div>
+    </nav>
+    <section class="hero-content container">
+      <div>
+        <p class="eyebrow">A SPACE TO READ & GROW</p>
+        <h1>Find your next<br><span>great read.</span></h1>
+        <p class="intro">A welcoming community library for curious minds. Explore popular books, discover new topics and become a member.</p>
+        <a class="button" href="#books">Explore books</a>
+      </div>
+      <div class="book-art" aria-label="Decorative stack of books">
+        <div class="book book-one">THE ART<br>OF LEARNING</div>
+        <div class="book book-two">SMALL<br>HABITS</div>
+        <div class="book book-three">NEW<br>WORLDS</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="about">
+      <p class="eyebrow">WELCOME TO BOOKNEST</p>
+      <h2>A little place with big ideas.</h2>
+      <p class="about-copy">BookNest is a sample library website created to make book discovery simple. Visitors can browse a small collection, check book availability and send a membership request using the form below.</p>
+      <div class="stats">
+        <div><strong>500+</strong><span>Books to explore</span></div>
+        <div><strong>7 days</strong><span>Open every week</span></div>
+        <div><strong>All ages</strong><span>Readers welcome</span></div>
+      </div>
+    </section>
+
+    <section class="section books-section" id="books">
+      <div class="container">
+        <p class="eyebrow">READER FAVOURITES</p>
+        <h2>Explore our collection</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Sample library catalogue</caption>
+            <thead>
+              <tr><th>Book ID</th><th>Book title</th><th>Category</th><th>Availability</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>B101</td><td>Wings of Fire</td><td>Biography</td><td><span class="available">Available</span></td></tr>
+              <tr><td>B102</td><td>The Alchemist</td><td>Fiction</td><td><span class="available">Available</span></td></tr>
+              <tr><td>B103</td><td>Atomic Habits</td><td>Self-help</td><td><span class="issued">Issued</span></td></tr>
+              <tr><td>B104</td><td>Ikigai</td><td>Lifestyle</td><td><span class="available">Available</span></td></tr>
+              <tr><td>B105</td><td>Think Like a Monk</td><td>Personal growth</td><td><span class="issued">Issued</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note">The catalogue is sample content for this front-end project.</p>
+      </div>
+    </section>
+
+    <section class="section container membership" id="membership">
+      <div>
+        <p class="eyebrow">BECOME A MEMBER</p>
+        <h2>Your next chapter starts here.</h2>
+        <p class="about-copy">Fill out this simple form to request a library membership. This demonstration form does not store or send information to a server.</p>
+        <ul>
+          <li>Discover books across different categories</li>
+          <li>Build a regular reading habit</li>
+          <li>Be part of a reading community</li>
+        </ul>
+      </div>
+      <form action="#" method="get">
+        <h3>Membership request</h3>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" placeholder="Your phone number">
+
+        <label for="category">Favourite category</label>
+        <select id="category" name="category">
+          <option value="">Choose a category</option>
+          <option>Fiction</option>
+          <option>Science & technology</option>
+          <option>Biography</option>
+          <option>Self-help</option>
+        </select>
+
+        <label for="message">Why would you like to join?</label>
+        <textarea id="message" name="message" rows="3" placeholder="Write a short message..."></textarea>
+        <button class="button" type="submit">Send request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© 2026 BookNest Library · A student HTML & CSS project</p></footer>
+</body>
+</html>
