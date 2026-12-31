@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub | Campus Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">Student<span>Hub</span></a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#register">Join us</a>
+      </div>
+    </nav>
+    <section class="hero container">
+      <div>
+        <p class="eyebrow">YOUR CAMPUS, ORGANIZED</p>
+        <h1>Make every<br><span>college day count.</span></h1>
+        <p class="intro">A simple student space to explore campus activities, check your weekly timetable and connect with fellow learners.</p>
+        <a class="btn" href="#register">Get started</a>
+      </div>
+      <div class="hero-card">
+        <p class="card-label">A little reminder</p>
+        <h2>Learn something<br>new every day.</h2>
+        <p>Stay curious. Stay consistent.</p>
+        <div class="mini-line"></div>
+        <strong>Student life, made simpler.</strong>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="features">
+      <p class="eyebrow">WHAT YOU CAN DO</p>
+      <h2 class="section-title">One place for your campus basics.</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="feature-icon">01</div>
+          <h3>Plan your week</h3>
+          <p>Use the timetable below to keep track of your classes and study time.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">02</div>
+          <h3>Stay connected</h3>
+          <p>Share your details through the student registration form.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">03</div>
+          <h3>Share feedback</h3>
+          <p>Tell us what can make student life and campus activities better.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timetable-section" id="timetable">
+      <div class="container">
+        <p class="eyebrow">WEEKLY PLAN</p>
+        <h2 class="section-title">Sample class timetable</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Semester 1 — Sample timetable</caption>
+            <thead>
+              <tr><th>Day</th><th>09:00–10:00</th><th>10:00–11:00</th><th>11:00–12:00</th><th>12:00–01:00</th></tr>
+            </thead>
+            <tbody>
+              <tr><th>Monday</th><td>Web Design</td><td>Mathematics</td><td colspan="2">Practical Lab</td></tr>
+              <tr><th>Tuesday</th><td>Programming</td><td>Web Design</td><td>Library</td><td>Mathematics</td></tr>
+              <tr><th>Wednesday</th><td colspan="2">Programming Lab</td><td>Mathematics</td><td>Web Design</td></tr>
+              <tr><th>Thursday</th><td>Mathematics</td><td>Programming</td><td colspan="2">Web Design Lab</td></tr>
+              <tr><th>Friday</th><td>Web Design</td><td>Library</td><td>Programming</td><td>Activity</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Note: This is sample data. Update the subjects and timings according to your college schedule.</p>
+      </div>
+    </section>
+
+    <section class="section container form-layout" id="register">
+      <div>
+        <p class="eyebrow">BE PART OF THE COMMUNITY</p>
+        <h2 class="section-title">Student registration</h2>
+        <p class="intro dark">Fill in the form to introduce yourself. This is a front-end demo form for practice.</p>
+        <div class="quote">“Small steps every day lead to big results.”</div>
+      </div>
+      <form action="#" method="get">
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+        <label for="course">Course</label>
+        <select id="course" name="course">
+          <option value="">Select your course</option>
+          <option>MCA</option>
+          <option>BCA</option>
+          <option>BBA</option>
+          <option>Other</option>
+        </select>
+
+        <label for="about">A little about you</label>
+        <textarea id="about" name="about" rows="4" placeholder="Your interests and goals..."></textarea>
+
+        <button class="btn" type="submit">Submit details</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Student Hub · Made for learning HTML & CSS</p></footer>
+</body>
+</html>
